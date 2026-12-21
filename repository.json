@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "riddle450-player-sources",
+  "name": "riddle450 Player Sources",
+  "enabled": true,
+  "publishedAtMs": 1797811200000,
+  "signature": "",
+  "modules": [
+    {
+      "moduleId": "peppercarrot-riddle450",
+      "moduleFamilyId": "peppercarrot-riddle450",
+      "moduleIdentity": "SP-IMG-9101-PEPPERCARROT",
+      "moduleIdentityNumber": 9101,
+      "contentType": "image",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "Multiple languages"
+      },
+      "name": "Pepper&Carrot",
+      "version": "0.1.0-beta.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/riddle450/synthetiq-player-sources/main/modules/peppercarrot-0.1.0-beta.1.zip",
+      "packagePath": "/riddle450/synthetiq-player-sources/main/modules/peppercarrot-0.1.0-beta.1.zip",
+      "sha256": "2a19af5ebc73f10120ba8609954ae2c734c0e4295b5528cf4021edd8797ec06e",
+      "signature": "",
+      "publishedAtMs": 1797811200000
+    }
+  ]
+}
