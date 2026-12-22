@@ -1,0 +1,20 @@
+{
+  "id": "REPLACE-id-yourname",
+  "name": "REPLACE Source Name",
+  "contentType": "image",
+  "contractVersion": 4,
+  "moduleVersion": "0.1.0-beta.1",
+  "description": "REPLACE: what it is, and its licence.",
+  "moduleFamilyId": "REPLACE-id-yourname",
+  "moduleIdentity": "SP-IMG-91XX-REPLACE",
+  "moduleIdentityNumber": 91,
+  "releaseTrack": "beta",
+  "moduleStatus": "trial",
+  "presentation": { "category": "Manga", "purpose": "Manga", "recommended": false, "language": "English" },
+  "config": {
+    "runtime": { "entry": "index.js", "mode": "local" },
+    "caps": { "homeMaxResults": 10, "maxResponseBytes": 5242880, "timeoutMs": 30000, "maxConcurrentRequests": 4 },
+    "baseUrl": "https://REPLACE.example",
+    "imageHeaders": { "Accept": "image/*,*/*", "Referer": "https://REPLACE.example/" }
+  }
+}
